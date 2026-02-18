@@ -11,6 +11,7 @@ import {
 import { widgetTaskHandler } from './widget/widget-task-handler';
 import { WidgetConfigurationScreen } from './widget/WidgetConfigurationScreen';
 
+
 // This file should only import and register the root. No components or exports
 // should be added here.
 renderRootComponent(App);

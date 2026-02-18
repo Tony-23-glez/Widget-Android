@@ -66,6 +66,15 @@
               "updatePeriodMillis": 1800000,
               "resizeMode": "horizontal|vertical", 
               "widgetFeatures": "reconfigurable"
+            },
+            {
+              "name": "Rating",
+              "label": "Rating Stars Widget",
+              "minWidth": "320dp",
+              "minHeight": "120dp",
+              "description": "Widget para calificar con estrellas",
+              "previewImage": "./assets/images/icon.png",
+              "updatePeriodMillis": 0
             }
           ]
         }
